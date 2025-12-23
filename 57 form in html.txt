@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <form action="action">
+    <div>
+        <label for="name">Name :</label>
+        <input type="text" placeholder="enter your name" name="name" id="name">
+    </div>
+    <br>
+    <div>
+        <label for="mail">Mail : </label>
+        <input type="mail" placeholder="enter your mail" name="mail" id="mail">
+    </div>
+    <br>
+    <div>
+        <label for="number">Number :</label>
+        <input type="number" placeholder="enter your number" name="number" id="number">
+    </div>
+    <br>
+    <div>
+        <label for="age">Age :</label>
+        <input type="number" placeholder="enter your age" name="age" id="age">
+    </div>
+    <br>
+    <div>
+        <label for="sex">Gender :</label>
+        <label for="male">Male</label>
+        <input type="radio" name="gender" id="male" value="male">
+        <label for="female">Female</label>
+        <input type="radio" name="gender" id="female" value="female">
+    </div>
+    <br>
+    <div>
+        <label for="country">Country : </label>
+        <select name="country" id="country">
+            <option>set your country</option>
+            <option value="india">India</option>
+            <option value="usa">USA</option>
+            <option value="uk">UK</option>
+            <option value="canada">Canada</option>
+        </select>
+    </div>
+    <br>
+    <div>
+        <label for="Message">Message :</label>
+        <textarea name="message" id="Message" cols="15" rows="5" placeholder="enter your message"></textarea>
+    </div>
+    <br>
+    <div>
+        <label for="subscribe">Subscribe? </label>
+        <input type="checkbox" name="Subscribe" id="Subscribe">
+    </div>
+    <br>
+    <div>
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+    </div>
+
+   </form> 
+
+</body>
+</html>
